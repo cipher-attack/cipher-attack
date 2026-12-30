@@ -7,7 +7,7 @@
 ![](https://count.getloli.com/get/@cipher-attack)
 ### About Me
 
-I'm a freshman at Debre Birhan University, based in Addis Ababa, Ethiopia, and currently doing software development on the side — mostly [Chimera](https://github.com/cipher-attack/Chimera), a tool around Android internals and hardware HID emulation.
+I'm a freshman at Debre Birhan University, based in Addis Ababa, Ethiopia, and currently doing software development on the side - mostly [Chimera](https://github.com/cipher-attack/Chimera), a tool around Android internals and hardware HID emulation.
 
 I was born on Nehase 22, according to the [Ethiopian calendar](https://en.wikipedia.org/wiki/Ethiopian_calendar) :birthday:.
 

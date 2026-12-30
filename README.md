@@ -1,9 +1,7 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
-    <img src="./light.svg" width="260" alt="cipher-attack">
-  </picture>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
+  <img src="./light.svg" width="260" alt="cipher-attack">
+</picture>
 
 ### Hey, I'm Cipher 👋
 ![Profile views](https://komarev.com/ghpvc/?username=cipher-attack&color=0d1117&style=flat-square&label=views)

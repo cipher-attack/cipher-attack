@@ -4,7 +4,8 @@
 </div>
 
 ### Hey, I'm Cipher 👋
-![](https://count.getloli.com/get/@cipher-attack)
+![Profile views](https://komarev.com/ghpvc/?username=cipher-attack&color=0d1117&style=flat-square&label=views)
+
 ### About Me
 
 I'm a freshman at Debre Birhan University, based in Addis Ababa, Ethiopia, and currently doing software development on the side - mostly [Chimera](https://github.com/cipher-attack/Chimera), a tool around Android internals and hardware HID emulation.

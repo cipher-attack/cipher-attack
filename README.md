@@ -1,30 +1,11 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
-  <img src="./light.svg" width="260" alt="cipher-attack">
-</picture>
+I'm a freshman at [Debre Birhan University](https://dbu.edu.et), based in Addis Ababa, Ethiopia.
 
-### Hey, I'm Cipher 👋
-![Profile views](https://komarev.com/ghpvc/?username=cipher-attack&color=0d1117&style=flat-square&label=views)
+Most of my time right now goes into [Chimera](https://github.com/cipher-attack/Chimera), an Android app for HID emulation and hardware level attacks, built for red team and physical security testing. The core trick is writing raw HID straight through ConfigFS to `/dev/hidg0` so the phone itself becomes the injection device, running [DuckyScript](https://docs.hak5.org/hak5-usb-rubber-ducky/duckyscript-quick-reference) payloads on device, with a BLE fallback and a USB mass storage disguise for when HID alone won't get you in. Kotlin and Compose on top, C++ and JNI wherever it actually has to touch the kernel.
 
-### About Me
+Born on Nehase 22, by the [Ethiopian calendar](https://en.wikipedia.org/wiki/Ethiopian_calendar).
 
-I'm a freshman at Debre Birhan University, based in Addis Ababa, Ethiopia.
+My mood decides the day outside of code. Some days it's a game, some days I'm back staring at charts (a whole year or so of my life disappeared into crypto and forex trading at one point), and soul music is pretty much always on somewhere in the background.
 
-Right now I'm mostly building [Chimera](https://github.com/cipher-attack/Chimera), an Android app for HID emulation and hardware level attacks, built for red team and physical security testing. It writes raw HID straight through ConfigFS to `/dev/hidg0`, runs DuckyScript payloads on device, and can fall back to BLE or spoof itself as a USB mass storage device. Kotlin and Jetpack Compose for the app, C++ and JNI for anything that touches the kernel.
+Film-wise I lean toward anything built around a plan, the kind where you're scheming three steps ahead with the characters, but magic is what actually gets me, Merlin and King Arthur style. There may have been a night after one too many episodes when I went outside and tried casting a spell myself. On the page, [Yismake Worku](https://asymptotejournal.com/blog/2020/02/11/translation-tuesday-the-lost-spell-by-yismake-worku) is the one whose storytelling hits different.
 
-I was born on Nehase 22, according to the [Ethiopian calendar](https://en.wikipedia.org/wiki/Ethiopian_calendar).
-
-Outside of code, my mood decides the day. Sometimes it's a game, sometimes I'm back staring at charts (I spent a good year or so fully inside crypto and forex trading), and soul music is almost always playing somewhere in the background.
-
-For film, I lean toward anything built around a plan, the kind where you're scheming three steps ahead with the characters. But what really pulls me in is magic, Merlin and King Arthur style. There may have been a night, after one too many episodes, when I went outside and tried casting a spell myself.
-
-For writer, I prefer Yismake Worku. The way he tells a story is something else.
-
-Open to collaborating on Chimera or anything around Android internals, and happy to hear feedback if you've tried it.
-
-### Say hi
-
-- [X](https://x.com/Cipher_attacks)
-- [YouTube](https://www.youtube.com/@cipher-attack)
-- [LinkedIn](https://et.linkedin.com/in/cipher-attack-93582433)
-- [Telegram](https://t.me/cipher_attacks)
+Open to collaborating on Chimera or anything around Android internals. Happy to hear feedback too, if you've tried it.
